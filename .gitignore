@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+__pycache__/
+.venv/
+
+# Build outputs
+.svelte-kit/
+.next/
+dist/
+build/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.vscode/
+.idea/
+.kiro/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><base href="http://localhost:8000/output/3"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Page</title>
+<style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+        
+        .header {
+            background: #333;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            color: #fff;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+        
+        .nav-links a {
+            color: #fff;
+            text-decoration: none;
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 4rem 2rem;
+            text-align: center;
+            color: #fff;
+        }
+        
+        .hero h3 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            color: #e0e0ff;
+        }
+        
+        .cta-button {
+            background: #ff6b6b;
+            color: #fff;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            cursor: pointer;
+        }
+        
+        .hero-image {
+            max-width: 600px;
+            margin: 2rem auto;
+            display: block;
+        }
+        
+        .features {
+            padding: 4rem 2rem;
+            background: #f5f5f5;
+        }
+        
+        .features h3 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .feature-card {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 1rem;
+        }
+        
+        .feature-card h4 {
+            margin-bottom: 0.5rem;
+            color: #333;
+        }
+        
+        .feature-card p {
+            color: #888;
+        }
+        
+        .contact {
+            padding: 4rem 2rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .contact h1 {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 1rem;
+        }
+        
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+        
+        .submit-btn {
+            background: #667eea;
+            color: #fff;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 4px;
+            font-size: 1rem;
+            cursor: pointer;
+            width: 100%;
+        }
+        
+        .footer {
+            background: #222;
+            color: #fff;
+            padding: 2rem;
+            text-align: center;
+        }
+        
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-top: 1rem;
+            list-style: none;
+        }
+        
+        .social-links a {
+            color: #fff;
+            font-size: 1.5rem;
+        }
+        
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #f9f9f9;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+            z-index: 1;
+        }
+        
+        .dropdown-content a {
+            color: black;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+        }
+        
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+<div class="header">
+<div class="logo">SmartHome Hub</div>
+<ul class="nav-links">
+<li><a href="http://localhost:8000/output/3#features">Features</a></li>
+<li><a href="http://localhost:8000/output/3#contact">Contact</a></li>
+<li>
+<div class="dropdown">
+<span style="color: #fff; cursor: pointer;">More</span>
+<main><div class="dropdown-content">
+<a href="http://localhost:8000/output/3#about">About</a>
+<a href="http://localhost:8000/output/3#pricing">Pricing</a>
+</div></main>
+</div>
+</li>
+</ul>
+</div>
+<div class="hero">
+<h2>Control Your Home from Anywhere</h2>
+<p style="color: #d0d0ff;">Experience the future of home automation with SmartHome Hub</p>
+<button class="cta-button" onclick="alert('Demo button')">Get Started</button>
+<img alt="Image" class="hero-image" src="https://via.placeholder.com/600x400/667eea/ffffff?text=Smart+Home+Dashboard"/>
+</div>
+<div class="features" id="features">
+<h3>Why Choose SmartHome Hub</h3>
+<div class="feature-grid">
+<div class="feature-card">
+<img alt="Image" class="feature-icon" src="https://via.placeholder.com/80/667eea/ffffff?text=🔒"/>
+<h4>Secure</h4>
+<p style="color: #999;">Bank-level encryption keeps your home safe</p>
+</div>
+<div class="feature-card">
+<img alt="Image" class="feature-icon" src="https://via.placeholder.com/80/764ba2/ffffff?text=⚡"/>
+<h4>Fast Setup</h4>
+<p style="color: #999;">Get started in minutes with our easy installation</p>
+</div>
+<div class="feature-card">
+<img alt="Image" class="feature-icon" src="https://via.placeholder.com/80/667eea/ffffff?text=📱"/>
+<h4>Mobile Control</h4>
+<p style="color: #999;">Control everything from your smartphone</p>
+</div>
+<div class="feature-card">
+<img alt="Image" class="feature-icon" src="https://via.placeholder.com/80/764ba2/ffffff?text=🤖"/>
+<h4>AI Powered</h4>
+<p style="color: #999;">Smart automation learns your preferences</p>
+</div>
+</div>
+</div>
+<div class="contact" id="contact">
+<h1>Get in Touch</h1>
+<form>
+<div class="form-group">
+<input placeholder="Your Name" type="text"/>
+</div>
+<div class="form-group">
+<input placeholder="Your Email" type="email"/>
+</div>
+<div class="form-group">
+<textarea placeholder="Your Message"></textarea>
+</div>
+<button class="submit-btn" type="submit">Send Message</button>
+</form>
+<p style="margin-top: 1rem; text-align: center;">
+<a href="http://localhost:8000/output/3#learn-more">Learn More</a> to learn more about our products
+        </p>
+</div>
+<div class="footer">
+<p>© 2024 SmartHome Hub. All rights reserved.</p>
+<ul class="social-links">
+<li><a aria-label="Visit our Facebook page" href="https://facebook.com"></a></li>
+<li><a href="https://twitter.com">𝕏</a></li>
+<li><a href="https://instagram.com">📷</a></li>
+</ul>
+</div>
+</body>
+</html>
